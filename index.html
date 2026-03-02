@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <!-- ================================================================
+       EJRAA CO. — تخليص المعاملات | Official Website Clone
+       Author: Built with Antigravity AI
+       License: MIT
+       Deployment: GitHub Pages Ready
+  ================================================================ -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ===== SEO META TAGS ===== -->
+  <title>EJRAA CO. | شريكك الأسرع في تخليص المعاملات الحكومية والخاصة</title>
+  <meta name="description" content="EJRAA CO. — تخليص معاملاتك الحكومية والخاصة بدون تعقيد. من تأسيس الشركات والترخيص إلى التأشيرات والإقامات والتوثيقات والتصديقات. فريق مختص يتابع كل خطوة بشفافية." />
+  <meta name="keywords" content="تخليص معاملات, إجراء, تأسيس شركات, تراخيص, تأشيرات, إقامات, توثيق, تصديق, ترجمة معتمدة, تأمينات, موارد بشرية, EJRAA" />
+  <meta name="author" content="EJRAA CO." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.ejraaco.com/" />
+
+  <!-- ===== OPEN GRAPH META TAGS (Facebook, LinkedIn) ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.ejraaco.com/" />
+  <meta property="og:title" content="EJRAA CO. | شريكك الأسرع في تخليص المعاملات" />
+  <meta property="og:description" content="تخليص معاملاتك الحكومية والخاصة بدون تعقيد — تأسيس شركات، تأشيرات، إقامات، توثيقات، ترجمة معتمدة وأكثر." />
+  <meta property="og:image" content="assets/images/og-image.png" />
+  <meta property="og:locale" content="ar_AE" />
+  <meta property="og:site_name" content="EJRAA CO." />
+
+  <!-- ===== TWITTER CARD META TAGS ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="EJRAA CO. | شريكك الأسرع في تخليص المعاملات" />
+  <meta name="twitter:description" content="تخليص معاملاتك الحكومية والخاصة بدون تعقيد." />
+  <meta name="twitter:image" content="assets/images/og-image.png" />
+
+  <!-- ===== FAVICON ===== -->
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png" />
+  <link rel="manifest" href="assets/manifest.json" />
+  <meta name="theme-color" content="#6366f1" />
+
+  <!-- ===== GOOGLE FONTS — Almarai (Arabic) ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet" />
+
+  <!-- ===== FONT AWESOME (CDN) for Icons ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- ===== MAIN STYLESHEET ===== -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- ===== CACHING HINT (for server config)
+       Add to your .htaccess or server config:
+       Cache-Control: public, max-age=31536000, immutable (for assets)
+       Cache-Control: no-cache (for index.html)
+  ===== -->
+</head>
+
+<body>
+
+  <!-- ===================================
+       LOADING SCREEN ANIMATION
+  =================================== -->
+  <div id="loader" class="loader" role="status" aria-label="جاري التحميل">
+    <div class="loader__spinner">
+      <div class="loader__ring"></div>
+      <div class="loader__logo">
+        <span class="loader__e">E</span>
+      </div>
+    </div>
+    <p class="loader__text">جاري التحميل...</p>
+  </div>
+
+  <!-- ===================================
+       HEADER / NAVIGATION
+  =================================== -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="التنقل الرئيسي">
+
+      <!-- Logo (right side in RTL) -->
+      <a href="#home" class="nav__logo" aria-label="EJRAA CO. الصفحة الرئيسية">
+        <div class="nav__logo-icon" aria-hidden="true">
+          <svg viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg" width="56" height="56">
+            <!-- Person silhouette -->
+            <circle cx="38" cy="12" r="7" fill="#1e293b"/>
+            <path d="M26 40 Q22 28 38 24 Q54 28 50 40 L46 55 H30 Z" fill="#1e293b"/>
+            <!-- Handshake / circular arrows -->
+            <path d="M8 32 Q5 22 18 18" stroke="#f97316" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M8 32 Q5 42 18 44" stroke="#eab308" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <circle cx="18" cy="18" r="3" fill="#f97316"/>
+            <circle cx="18" cy="44" r="3" fill="#eab308"/>
+            <!-- Circular ring -->
+            <circle cx="18" cy="31" r="13" stroke="#6366f1" stroke-width="2.5" fill="none" stroke-dasharray="5 3"/>
+          </svg>
+        </div>
+        <div class="nav__logo-text">
+          <span class="nav__logo-brand">EJRAA <em>CO.</em></span>
+          <span class="nav__logo-tagline">لتخليص المعاملات</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Links (left side in RTL) -->
+      <ul class="nav__menu" id="navMenu" role="menubar">
+        <li role="none"><a href="#home"     class="nav__link active" role="menuitem">الرئيسية</a></li>
+        <li role="none"><a href="#services" class="nav__link" role="menuitem">خدماتنا</a></li>
+        <li role="none"><a href="#about"    class="nav__link" role="menuitem">عنّا</a></li>
+        <li role="none"><a href="#faq"      class="nav__link" role="menuitem">الأسئلة المتكررة</a></li>
+        <li role="none"><a href="#contact"  class="nav__link nav__link--cta" role="menuitem">اتصل بنا</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="nav__hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+        <span class="nav__hamburger-line"></span>
+      </button>
+
+    </nav>
+  </header>
+
+  <!-- ===================================
+       MAIN CONTENT
+  =================================== -->
+  <main>
+
+    <!-- ===================================
+         HERO SECTION
+    =================================== -->
+    <section class="hero" id="home" aria-labelledby="heroHeading">
+      <div class="container hero__inner">
+
+        <!-- Hero Text (right side) -->
+        <div class="hero__content" data-animate="fade-right">
+          <h1 class="hero__title" id="heroHeading">
+            EJRAA شريكك الأسرع في تخليص المعاملات
+          </h1>
+          <p class="hero__subtitle">
+            EJRAA — تخليص معاملاتك الحكومية والخاصة بدون تعقيد. من تأسيس الشركات وترخيصها إلى التأشيرات، الإقامات، التوثيقات والتصديقات... فريق مختص يتابع كل خطوة بالنيابة عنك بشفافية ومواعيد واضحة.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="hero__actions">
+            <a href="#contact" class="btn btn--primary" id="ctaQuote">
+              <i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
+              اطلب عرض سعر الآن
+            </a>
+            <a href="https://wa.me/971503430798" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp" id="ctaWhatsapp">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+              تواصل عبر واتساب
+            </a>
+            <a href="tel:+971503430798" class="btn btn--ghost" id="ctaCall">
+              <i class="fa-solid fa-phone" aria-hidden="true"></i>
+              اتصل بنا
+            </a>
+          </div>
+
+          <!-- Trust Badges -->
+          <div class="hero__trust">
+            <span class="trust-badge">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              سرّية البيانات
+            </span>
+            <span class="trust-badge">
+              <i class="fa-solid fa-eye" aria-hidden="true"></i>
+              متابعة حالية للمعاملة
+            </span>
+            <span class="trust-badge">
+              <i class="fa-solid fa-receipt" aria-hidden="true"></i>
+              فواتير واضحة
+            </span>
+          </div>
+        </div>
+
+        <!-- Hero Image (left side) -->
+        <div class="hero__image" data-animate="fade-left" aria-hidden="true">
+          <div class="hero__image-wrapper">
+            <!-- SVG Illustration — Government Document with Check -->
+            <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="hero__svg" role="img" aria-label="تخليص المعاملات الحكومية">
+              <!-- Background circle -->
+              <circle cx="200" cy="200" r="190" fill="#e0e8ff" opacity="0.5"/>
+
+              <!-- Central document -->
+              <rect x="130" y="110" width="140" height="180" rx="10" fill="white" stroke="#cbd5e1" stroke-width="2"/>
+              <line x1="150" y1="150" x2="250" y2="150" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+              <line x1="150" y1="170" x2="250" y2="170" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+              <line x1="150" y1="190" x2="250" y2="190" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+              <line x1="150" y1="210" x2="220" y2="210" stroke="#94a3b8" stroke-width="3" stroke-linecap="round"/>
+
+              <!-- Green Checkmark -->
+              <circle cx="200" cy="248" r="28" fill="#22c55e"/>
+              <polyline points="186,248 196,258 216,238" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+              <!-- Surrounding Icons (orbiting) -->
+              <!-- Top icon - Person/official -->
+              <circle cx="200" cy="55" r="28" fill="#6366f1" opacity="0.15"/>
+              <circle cx="200" cy="55" r="28" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="200" y="63" text-anchor="middle" font-size="22" fill="#6366f1">👤</text>
+
+              <!-- Top-left - Building -->
+              <circle cx="85" cy="120" r="28" fill="#f97316" opacity="0.12"/>
+              <circle cx="85" cy="120" r="28" fill="none" stroke="#f97316" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="85" y="128" text-anchor="middle" font-size="22">🏛️</text>
+
+              <!-- Top-right - Scale/Legal -->
+              <circle cx="315" cy="120" r="28" fill="#6366f1" opacity="0.12"/>
+              <circle cx="315" cy="120" r="28" fill="none" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="315" y="128" text-anchor="middle" font-size="22">⚖️</text>
+
+              <!-- Left - Community/Groups -->
+              <circle cx="55" cy="210" r="28" fill="#8b5cf6" opacity="0.12"/>
+              <circle cx="55" cy="210" r="28" fill="none" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="55" y="218" text-anchor="middle" font-size="22">🏢</text>
+
+              <!-- Right - Gear/License -->
+              <circle cx="345" cy="210" r="28" fill="#06b6d4" opacity="0.12"/>
+              <circle cx="345" cy="210" r="28" fill="none" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="345" y="218" text-anchor="middle" font-size="22">⚙️</text>
+
+              <!-- Bottom-left - Crown/Ministry -->
+              <circle cx="85" cy="310" r="28" fill="#f59e0b" opacity="0.12"/>
+              <circle cx="85" cy="310" r="28" fill="none" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="85" y="318" text-anchor="middle" font-size="22">👑</text>
+
+              <!-- Bottom-right - Bank -->
+              <circle cx="315" cy="310" r="28" fill="#10b981" opacity="0.12"/>
+              <circle cx="315" cy="310" r="28" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="315" y="318" text-anchor="middle" font-size="22">🏦</text>
+
+              <!-- Connector dashed lines -->
+              <line x1="200" y1="83" x2="200" y2="110" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="109" y1="130" x2="135" y2="150" stroke="#f97316" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="291" y1="130" x2="265" y2="150" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="82" y1="200" x2="130" y2="220" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="318" y1="200" x2="270" y2="220" stroke="#06b6d4" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="108" y1="295" x2="145" y2="270" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+              <line x1="292" y1="295" x2="255" y2="270" stroke="#10b981" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.5"/>
+            </svg>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================
+         SERVICES SECTION
+    =================================== -->
+    <section class="services" id="services" aria-labelledby="servicesHeading">
+      <div class="container">
+
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">ما نقدمه</span>
+          <h2 class="section-title" id="servicesHeading">خدماتنا الشاملة</h2>
+          <p class="section-subtitle">نغطي جميع احتياجاتك من خدمات تخليص المعاملات الحكومية والخاصة</p>
+        </div>
+
+        <div class="services__grid">
+
+          <!-- Service Card 1 -->
+          <article class="service-card" data-animate="fade-up" data-delay="0">
+            <div class="service-card__icon" style="--icon-color: #6366f1; --icon-bg: #eef2ff;">
+              <i class="fa-solid fa-building" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">تأسيس الشركات والترخيص</h3>
+            <p class="service-card__text">تأسيس شركتك وترخيصها في الإمارات بسهولة تامة، نتولى كافة الإجراءات نيابةً عنك.</p>
+          </article>
+
+          <!-- Service Card 2 -->
+          <article class="service-card" data-animate="fade-up" data-delay="100">
+            <div class="service-card__icon" style="--icon-color: #8b5cf6; --icon-bg: #f5f3ff;">
+              <i class="fa-solid fa-passport" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">التأشيرات والإقامات</h3>
+            <p class="service-card__text">استخراج وتجديد تأشيرات الإقامة والزيارة لجميع الفئات بإجراءات سريعة ودقيقة.</p>
+          </article>
+
+          <!-- Service Card 3 -->
+          <article class="service-card" data-animate="fade-up" data-delay="200">
+            <div class="service-card__icon" style="--icon-color: #f97316; --icon-bg: #fff7ed;">
+              <i class="fa-solid fa-stamp" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">التصديق والأبوستيل</h3>
+            <p class="service-card__text">تصديق المستندات والوثائق الرسمية وشهادات الأبوستيل من الجهات المختصة.</p>
+          </article>
+
+          <!-- Service Card 4 -->
+          <article class="service-card" data-animate="fade-up" data-delay="300">
+            <div class="service-card__icon" style="--icon-color: #10b981; --icon-bg: #ecfdf5;">
+              <i class="fa-solid fa-users-gear" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">العمالة والموارد البشرية</h3>
+            <p class="service-card__text">إجراءات الاستقدام، تصاريح العمل، بطاقات العمال وكافة خدمات وزارة الموارد البشرية.</p>
+          </article>
+
+          <!-- Service Card 5 -->
+          <article class="service-card" data-animate="fade-up" data-delay="0">
+            <div class="service-card__icon" style="--icon-color: #f59e0b; --icon-bg: #fffbeb;">
+              <i class="fa-solid fa-rotate" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">تجديد التراخيص والتعديلات</h3>
+            <p class="service-card__text">تجديد تراخيص الأعمال والتعديل عليها بما يشمل التغييرات في النشاط والشركاء والعنوان.</p>
+          </article>
+
+          <!-- Service Card 6 -->
+          <article class="service-card" data-animate="fade-up" data-delay="100">
+            <div class="service-card__icon" style="--icon-color: #06b6d4; --icon-bg: #ecfeff;">
+              <i class="fa-solid fa-language" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">الترجمة القانونية المعتمدة</h3>
+            <p class="service-card__text">ترجمة المستندات الرسمية والقانونية بشكل معتمد ومعترف به لدى جميع الجهات الحكومية.</p>
+          </article>
+
+          <!-- Service Card 7 -->
+          <article class="service-card" data-animate="fade-up" data-delay="200">
+            <div class="service-card__icon" style="--icon-color: #ec4899; --icon-bg: #fdf2f8;">
+              <i class="fa-solid fa-shield-heart" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">التأمينات الأساسية</h3>
+            <p class="service-card__text">خدمات التأمين الصحي، تأمين العمال، والتأمينات الأخرى المطلوبة للامتثال القانوني.</p>
+          </article>
+
+          <!-- Service Card 8 -->
+          <article class="service-card" data-animate="fade-up" data-delay="300">
+            <div class="service-card__icon" style="--icon-color: #64748b; --icon-bg: #f8fafc;">
+              <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+            </div>
+            <h3 class="service-card__title">حجز المواعيد الحكومية</h3>
+            <p class="service-card__text">حجز مواعيد الدوائر والجهات الحكومية المختلفة مما يوفر وقتك وجهدك في الانتظار.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================
+         WHY EJRAA SECTION
+    =================================== -->
+    <section class="why-us" id="about" aria-labelledby="whyHeading">
+      <div class="container">
+
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">ميّزنا</span>
+          <h2 class="section-title" id="whyHeading">لماذا EJRAA؟</h2>
+          <p class="section-subtitle">نلتزم بتقديم تجربة استثنائية تجعل معاملاتك أبسط وأسرع</p>
+        </div>
+
+        <div class="why-us__grid">
+
+          <div class="why-card" data-animate="fade-up" data-delay="0">
+            <div class="why-card__icon">
+              <i class="fa-solid fa-user-tie" aria-hidden="true"></i>
+            </div>
+            <h3 class="why-card__title">مناديب متخصصون</h3>
+            <p class="why-card__text">فريق من المناديب ذوي الخبرة يعرف دهاليز كل دائرة وكيفية إتمام المعاملات بدون تعقيد.</p>
+          </div>
+
+          <div class="why-card" data-animate="fade-up" data-delay="100">
+            <div class="why-card__icon">
+              <i class="fa-solid fa-coins" aria-hidden="true"></i>
+            </div>
+            <h3 class="why-card__title">تسعير شفاف وواضح</h3>
+            <p class="why-card__text">لا مفاجآت في الفاتورة، تحصل على عرض سعر تفصيلي قبل البدء بأي إجراء.</p>
+          </div>
+
+          <div class="why-card" data-animate="fade-up" data-delay="200">
+            <div class="why-card__icon">
+              <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            </div>
+            <h3 class="why-card__title">تحديثات فورية</h3>
+            <p class="why-card__text">نُبقيك على اطلاع دائم بحالة معاملتك عبر واتساب ورسائل نصية فورية.</p>
+          </div>
+
+          <div class="why-card" data-animate="fade-up" data-delay="300">
+            <div class="why-card__icon">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            </div>
+            <h3 class="why-card__title">مدير حساب مخصص</h3>
+            <p class="why-card__text">لكل عميل مدير حساب خاص به يتابع جميع معاملاته ويكون نقطة تواصل وحيدة.</p>
+          </div>
+
+          <div class="why-card" data-animate="fade-up" data-delay="400">
+            <div class="why-card__icon">
+              <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+            </div>
+            <h3 class="why-card__title">استجابة سريعة</h3>
+            <p class="why-card__text">نرد على استفساراتك خلال دقائق ونبدأ تنفيذ المعاملات في أسرع وقت ممكن.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================
+         HOW WE WORK SECTION
+    =================================== -->
+    <section class="how-we-work" aria-labelledby="howHeading">
+      <div class="container">
+
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">العملية</span>
+          <h2 class="section-title" id="howHeading">كيف نعمل</h2>
+          <p class="section-subtitle">خمس خطوات بسيطة تُنجز معاملتك بدون تعقيد أو عناء</p>
+        </div>
+
+        <div class="steps__wrapper">
+          <div class="steps__line" aria-hidden="true"></div>
+
+          <div class="steps__grid">
+
+            <div class="step" data-animate="fade-up" data-delay="0">
+              <div class="step__number" aria-hidden="true">١</div>
+              <i class="fa-solid fa-comment-dots step__icon" aria-hidden="true"></i>
+              <h3 class="step__title">إرسال التفاصيل</h3>
+              <p class="step__text">أخبرنا بنوع المعاملة المطلوبة عبر واتساب أو الاتصال المباشر.</p>
+            </div>
+
+            <div class="step" data-animate="fade-up" data-delay="100">
+              <div class="step__number" aria-hidden="true">٢</div>
+              <i class="fa-solid fa-file-invoice step__icon" aria-hidden="true"></i>
+              <h3 class="step__title">عرض السعر</h3>
+              <p class="step__text">نُعدّ لك عرض سعر تفصيلي مكتوب بجميع التكاليف خلال ساعات معدودة.</p>
+            </div>
+
+            <div class="step" data-animate="fade-up" data-delay="200">
+              <div class="step__number" aria-hidden="true">٣</div>
+              <i class="fa-solid fa-folder-open step__icon" aria-hidden="true"></i>
+              <h3 class="step__title">تجميع المستندات</h3>
+              <p class="step__text">نطلب منك المستندات المطلوبة فقط ونوجهك في كيفية تجهيزها.</p>
+            </div>
+
+            <div class="step" data-animate="fade-up" data-delay="300">
+              <div class="step__number" aria-hidden="true">٤</div>
+              <i class="fa-solid fa-gears step__icon" aria-hidden="true"></i>
+              <h3 class="step__title">التنفيذ</h3>
+              <p class="step__text">يتولى فريقنا تنفيذ جميع إجراءات المعاملة بالنيابة عنك مع تحديثات مستمرة.</p>
+            </div>
+
+            <div class="step" data-animate="fade-up" data-delay="400">
+              <div class="step__number" aria-hidden="true">٥</div>
+              <i class="fa-solid fa-box-open step__icon" aria-hidden="true"></i>
+              <h3 class="step__title">التسليم</h3>
+              <p class="step__text">نُسلّمك معاملتك مكتملة مع فاتورة واضحة وإيصال رسمي بكل ما تم إنجازه.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================
+         FAQ SECTION
+    =================================== -->
+    <section class="faq" id="faq" aria-labelledby="faqHeading">
+      <div class="container">
+
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">استفساراتك</span>
+          <h2 class="section-title" id="faqHeading">الأسئلة المتكررة</h2>
+          <p class="section-subtitle">إجابات على أكثر الأسئلة شيوعاً التي يطرحها عملاؤنا</p>
+        </div>
+
+        <div class="faq__list" data-animate="fade-up">
+
+          <div class="faq__item" id="faq1">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq1-answer">
+              <span>ما هي أنواع المعاملات التي تغطيها EJRAA؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq1-answer" role="region" aria-labelledby="faq1">
+              <p>نغطي طيفاً واسعاً من المعاملات تشمل: تأسيس الشركات، استخراج وتجديد التراخيص التجارية، التأشيرات والإقامات بأنواعها، تصاريح العمل، التصديق والأبوستيل، الترجمة القانونية المعتمدة، وحجز المواعيد الحكومية.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" id="faq2">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq2-answer">
+              <span>كم يستغرق إنجاز المعاملة؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq2-answer" role="region" aria-labelledby="faq2">
+              <p>تختلف المدة حسب نوع المعاملة والجهة الحكومية المختصة. نحن نُقدّر لك الوقت المتوقع مسبقاً في عرض السعر ونسعى دائماً لإنجاز المعاملة في أسرع وقت ممكن مع إبلاغك بأي تأخيرات فور حدوثها.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" id="faq3">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq3-answer">
+              <span>هل يمكنني متابعة سير معاملتي؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq3-answer" role="region" aria-labelledby="faq3">
+              <p>نعم، نضمن لك الشفافية التامة في متابعة معاملتك. يتواصل معك مدير حسابك المخصص عبر واتساب لإبلاغك بكل مستجد، وتحصل على تحديثات فورية في كل مرحلة حتى الإنجاز التام.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" id="faq4">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq4-answer">
+              <span>ما هي سياستكم في الأسعار؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq4-answer" role="region" aria-labelledby="faq4">
+              <p>نؤمن بالشفافية الكاملة في التسعير. تحصل على عرض سعر مفصّل ومكتوب قبل البدء في أي إجراء، يشمل رسوم الخدمة ورسوم الجهات الحكومية بشكل منفصل وواضح. لا توجد رسوم خفية أو مفاجآت في الفاتورة النهائية.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" id="faq5">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq5-answer">
+              <span>هل تخدمون الأفراد والشركات على حد سواء؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq5-answer" role="region" aria-labelledby="faq5">
+              <p>نعم، نخدم كلاً من الأفراد والشركات بمختلف أحجامها. للأفراد نُقدم خدمات التأشيرات والإقامات والترجمة وغيرها، وللشركات نُقدم خدمات شاملة من التأسيس حتى الإدارة اليومية للمعاملات الحكومية.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" id="faq6">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq6-answer">
+              <span>كيف أبدأ الاستفادة من خدماتكم؟</span>
+              <i class="fa-solid fa-chevron-down faq__icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq__answer" id="faq6-answer" role="region" aria-labelledby="faq6">
+              <p>ببساطة، تواصل معنا عبر واتساب أو اتصل بنا مباشرة. سيتواصل معك أحد مناديبنا خلال دقائق للاستماع لاحتياجاتك وتقديم عرض سعر مناسب. يمكنك أيضاً ملء نموذج الاستفسار على هذه الصفحة وسنرد عليك في أقرب وقت.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================
+         CONTACT SECTION
+    =================================== -->
+    <section class="contact" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">تواصل معنا</span>
+          <h2 class="section-title" id="contactHeading">ابدأ معاملتك الآن</h2>
+          <p class="section-subtitle">تواصل معنا وسيرد عليك فريقنا في أقرب وقت ممكن</p>
+        </div>
+
+        <div class="contact__inner" data-animate="fade-up">
+
+          <!-- Contact Form -->
+          <div class="contact__form-wrapper">
+            <form class="contact__form" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">الاسم الكامل <span aria-hidden="true">*</span></label>
+                <input type="text" id="name" name="name" placeholder="اكتب اسمك الكامل" required autocomplete="name" />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="phone">رقم الهاتف / واتساب <span aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="+971 50 XXX XXXX" required autocomplete="tel" />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">البريد الإلكتروني</label>
+                <input type="email" id="email" name="email" placeholder="example@domain.com" autocomplete="email" />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="service">نوع الخدمة المطلوبة <span aria-hidden="true">*</span></label>
+                <select id="service" name="service" required>
+                  <option value="" disabled selected>اختر الخدمة...</option>
+                  <option value="company">تأسيس الشركات والترخيص</option>
+                  <option value="visa">التأشيرات والإقامات</option>
+                  <option value="attestation">التصديق والأبوستيل</option>
+                  <option value="hr">العمالة والموارد البشرية</option>
+                  <option value="renewal">تجديد التراخيص والتعديلات</option>
+                  <option value="translation">الترجمة القانونية المعتمدة</option>
+                  <option value="insurance">التأمينات الأساسية</option>
+                  <option value="appointment">حجز المواعيد الحكومية</option>
+                  <option value="other">أخرى</option>
+                </select>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group form-group--full">
+                <label for="message">تفاصيل المعاملة</label>
+                <textarea id="message" name="message" rows="4" placeholder="اكتب تفاصيل معاملتك هنا..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                إرسال الطلب
+              </button>
+              <p class="form-note">
+                <i class="fa-solid fa-lock" aria-hidden="true"></i>
+                بياناتك محمية وسرية تماماً
+              </p>
+            </form>
+          </div>
+
+          <!-- Contact Info -->
+          <div class="contact__info">
+            <div class="contact-info-card">
+              <h3 class="contact-info-card__title">معلومات التواصل</h3>
+
+              <a href="https://wa.me/971503430798" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                <div class="contact-channel__icon contact-channel__icon--whatsapp">
+                  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                </div>
+                <div class="contact-channel__text">
+                  <span class="contact-channel__label">واتساب</span>
+                  <span class="contact-channel__value" dir="ltr">+971 50 343 0798</span>
+                </div>
+              </a>
+
+              <a href="tel:+971503430798" class="contact-channel">
+                <div class="contact-channel__icon contact-channel__icon--phone">
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                </div>
+                <div class="contact-channel__text">
+                  <span class="contact-channel__label">الهاتف</span>
+                  <span class="contact-channel__value" dir="ltr">+971 50 343 0798</span>
+                </div>
+              </a>
+
+              <a href="https://www.instagram.com/ejraa.coo" target="_blank" rel="noopener noreferrer" class="contact-channel">
+                <div class="contact-channel__icon contact-channel__icon--instagram">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </div>
+                <div class="contact-channel__text">
+                  <span class="contact-channel__label">إنستغرام</span>
+                  <span class="contact-channel__value" dir="ltr">@ejraa.coo</span>
+                </div>
+              </a>
+
+              <!-- Social Links -->
+              <div class="contact-info-card__social">
+                <span class="contact-info-card__social-label">تابعنا على</span>
+                <div class="social-links">
+                  <a href="https://wa.me/971503430798" target="_blank" rel="noopener noreferrer" class="social-link social-link--whatsapp" aria-label="واتساب">
+                    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://www.facebook.com/share/19yWWh3CCG/" target="_blank" rel="noopener noreferrer" class="social-link social-link--facebook" aria-label="فيسبوك">
+                    <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                  </a>
+                  <a href="https://www.instagram.com/ejraa.coo" target="_blank" rel="noopener noreferrer" class="social-link social-link--instagram" aria-label="إنستغرام">
+                    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                  </a>
+                  <a href="http://tiktok.com/@ejraaco" target="_blank" rel="noopener noreferrer" class="social-link social-link--tiktok" aria-label="تيك توك">
+                    <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================
+       FOOTER
+  =================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <!-- Footer Brand -->
+        <div class="footer__brand">
+          <a href="#home" class="footer__logo" aria-label="EJRAA CO.">
+            <span class="footer__logo-text">EJRAA <em>CO.</em></span>
+            <span class="footer__logo-tagline">لتخليص المعاملات</span>
+          </a>
+          <p class="footer__tagline">شريكك الأسرع في تخليص المعاملات الحكومية والخاصة في الإمارات</p>
+        </div>
+
+        <!-- Footer Links -->
+        <nav class="footer__nav" aria-label="التنقل في التذييل">
+          <h4 class="footer__nav-title">روابط سريعة</h4>
+          <ul class="footer__nav-list">
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#services">خدماتنا</a></li>
+            <li><a href="#about">لماذا EJRAA</a></li>
+            <li><a href="#faq">الأسئلة المتكررة</a></li>
+            <li><a href="#contact">اتصل بنا</a></li>
+          </ul>
+        </nav>
+
+        <!-- Footer Social -->
+        <div class="footer__social">
+          <h4 class="footer__nav-title">تواصل معنا</h4>
+          <div class="social-links social-links--footer">
+            <a href="https://wa.me/971503430798" target="_blank" rel="noopener noreferrer" class="social-link social-link--whatsapp" aria-label="واتساب">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.facebook.com/share/19yWWh3CCG/" target="_blank" rel="noopener noreferrer" class="social-link social-link--facebook" aria-label="فيسبوك">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/ejraa.coo" target="_blank" rel="noopener noreferrer" class="social-link social-link--instagram" aria-label="إنستغرام">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="http://tiktok.com/@ejraaco" target="_blank" rel="noopener noreferrer" class="social-link social-link--tiktok" aria-label="تيك توك">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+          </div>
+          <a href="https://wa.me/971503430798" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--sm footer__whatsapp">
+            <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+            ابدأ محادثة
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Footer Bottom Bar -->
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          &copy; <span id="year"></span> EJRAA CO خدمات تخليص معاملات شاملة — جميع الحقوق محفوظة
+        </p>
+        <p class="footer__credit">
+          صُمِّم بـ <i class="fa-solid fa-heart" aria-hidden="true" style="color: #ef4444;"></i> لخدمتك
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ===================================
+       SCROLL TO TOP BUTTON
+  =================================== -->
+  <button
+    class="scroll-top"
+    id="scrollTop"
+    aria-label="العودة للأعلى"
+    title="العودة للأعلى"
+    style="display:none;"
+  >
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ===================================
+       TOAST NOTIFICATION
+  =================================== -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <i class="fa-solid fa-check-circle toast__icon" aria-hidden="true"></i>
+    <span class="toast__message">تم إرسال طلبك بنجاح! سنتواصل معك قريباً.</span>
+  </div>
+
+  <!-- ===================================
+       MAIN JAVASCRIPT
+  =================================== -->
+  <script src="assets/js/script.js" defer></script>
+
+</body>
+</html>

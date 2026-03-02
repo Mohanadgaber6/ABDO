@@ -1,0 +1,17 @@
+{
+  "name": "EJRAA CO.",
+  "short_name": "EJRAA",
+  "description": "EJRAA CO. - شريكك الأسرع في تخليص المعاملات الحكومية والخاصة",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "images/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
